@@ -20,4 +20,8 @@ public class Calculator {
         }
         return a / b;
     }
+    
+    public long score(int x) {
+        return (long) x * 6 + 6;
+    }
 }
